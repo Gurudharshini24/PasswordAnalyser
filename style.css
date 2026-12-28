@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #101827, #243b55);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    background: white;
+    width: 450px;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.password-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.password-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+}
+
+.password-box input:focus {
+    border-color: #2563eb;
+}
+
+.password-box button {
+    padding: 10px 15px;
+    background: #64748b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.check-btn {
+    width: 100%;
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.check-btn:hover {
+    background: #1d4ed8;
+}
+
+#result {
+    margin-top: 25px;
+    text-align: left;
+    line-height: 2;
+}
+
+#suggestions {
+    margin-top: 20px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#suggestions h3 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+#suggestions ul {
+    padding-left: 22px;
+}
+
+.valid {
+    color: green;
+}
+
+.invalid {
+    color: red;
+}
+
+.warning {
+    color: #d97706;
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 100%;
+        padding: 25px;
+    }
+}

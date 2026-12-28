@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Strength Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Strength Analyzer</h1>
+
+        <p class="subtitle">Analyze your password security</p>
+
+        <div class="password-box">
+
+            <input type="password" id="password"
+            placeholder="Enter your password">
+
+            <button type="button" onclick="togglePassword()" id="toggle">
+                Show
+            </button>
+
+        </div>
+
+        <button class="check-btn" onclick="checkPassword()">
+            Analyze Password
+        </button>
+
+        <div id="result"></div>
+
+        <div id="suggestions"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
